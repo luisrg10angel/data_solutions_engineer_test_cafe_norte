@@ -1,0 +1,71 @@
+posicion,sku_pos,sku_erp,producto,categoria,origen_mapeo_pos,tiendas_con_inventario,unidades_netas_vendidas,stock_promedio_unidades,rotacion_6m,dias_de_inventario
+1,CN-00049,ERP-PROV-MX-049-A,Mocha Bebidas,bebidas,explicit,19,347,742.5,0.4674,389
+2,CN-00068,ERP-PROV-MX-068-C,Croissant Panaderia,panaderia,explicit,18,315,710.3,0.4435,410
+3,CN-00015,ERP-PROV-MX-015-D,Especial Cafe Molido,cafe_molido,explicit,17,296,684.1,0.4327,421
+4,CN-00067,ERP-PROV-MX-067-C,Premium Cafe Molido,cafe_molido,explicit,18,311,720.8,0.4314,422
+5,CN-00036,ERP-PROV-MX-036-A,Gourmet Cafe Grano,cafe_grano,inferred,17,292,684.5,0.4266,427
+6,CN-00047,ERP-PROV-MX-047-B,Filtros Mercancia,mercancia,explicit,18,302,713.3,0.4234,430
+7,CN-00069,ERP-PROV-MX-069-C,Estándar Cafe Grano,cafe_grano,explicit,18,298,719.1,0.4144,439
+8,CN-00053,ERP-PROV-MX-053-A,Sándwich Comida Caliente,comida_caliente,explicit,17,272,665.0,0.4090,445
+9,CN-00012,ERP-PROV-MX-012-B,Sándwich Comida Caliente,comida_caliente,explicit,13,214,525.9,0.4069,447
+10,CN-00052,ERP-PROV-MX-052-C,Americano Cafe Molido,cafe_molido,explicit,19,302,744.0,0.4059,448
+11,CN-00005,ERP-PROV-MX-005-C,Croissant Panaderia,panaderia,explicit,20,327,805.6,0.4059,448
+12,CN-00059,ERP-PROV-MX-059-B,Orgánico Cafe Grano,cafe_grano,explicit,18,293,726.9,0.4031,452
+13,CN-00002,ERP-PROV-MX-002-B,Sándwich Comida Caliente,comida_caliente,explicit,17,278,692.0,0.4017,453
+14,CN-00037,ERP-PROV-MX-037-C,Tradicional Cafe Molido,cafe_molido,explicit,15,240,599.0,0.4006,454
+15,CN-00013,ERP-PROV-MX-013-B,Selección Cafe Molido,cafe_molido,explicit,16,250,632.4,0.3953,460
+16,CN-00054,ERP-PROV-MX-054-B,Espresso Cafe Molido,cafe_molido,explicit,19,301,764.2,0.3939,462
+17,CN-00027,ERP-PROV-MX-027-B,Latte Bebidas,bebidas,explicit,19,298,757.7,0.3933,463
+18,CN-00025,ERP-PROV-MX-025-C,Latte Bebidas,bebidas,explicit,24,374,959.2,0.3899,467
+19,CN-00057,ERP-PROV-MX-057-C,Premium Cafe Grano,cafe_grano,explicit,12,186,478.7,0.3885,468
+20,CN-00058,ERP-PROV-MX-058-A,Chai Bebidas,bebidas,explicit,19,288,746.7,0.3857,472
+21,CN-00003,ERP-PROV-MX-003-D,Filtros Mercancia,mercancia,explicit,16,246,638.3,0.3854,472
+22,CN-00045,ERP-PROV-MX-045-D,Especial Cafe Grano,cafe_grano,explicit,19,290,754.1,0.3846,473
+23,CN-00004,ERP-PROV-MX-004-B,Prensa Francesa Mercancia,mercancia,explicit,16,243,635.0,0.3827,476
+24,CN-00038,ERP-PROV-MX-038-A,Selección Cafe Grano,cafe_grano,explicit,20,305,799.5,0.3815,477
+25,CN-00064,ERP-PROV-MX-064-C,Frappé Bebidas,bebidas,explicit,21,317,835.1,0.3796,479
+26,CN-00042,ERP-PROV-MX-042-A,Quiche Comida Caliente,comida_caliente,explicit,20,296,783.0,0.3780,481
+27,CN-00023,ERP-PROV-MX-023-B,Ensalada Comida Caliente,comida_caliente,explicit,18,266,712.6,0.3733,488
+28,CN-00061,ERP-PROV-MX-061-D,Descafeinado Cafe Molido,cafe_molido,explicit,22,322,871.7,0.3694,493
+29,CN-00016,ERP-PROV-MX-016-C,Quiche Comida Caliente,comida_caliente,inferred,19,280,758.4,0.3692,493
+30,CN-00034,ERP-PROV-MX-034-D,Estándar Cafe Molido,cafe_molido,explicit,16,237,642.3,0.3690,493
+31,CN-00056,ERP-PROV-MX-056-C,Empanada Panaderia,panaderia,explicit,22,322,874.5,0.3682,494
+32,CN-00014,ERP-PROV-MX-014-D,Descafeinado Cafe Grano,cafe_grano,explicit,16,235,640.9,0.3667,496
+33,CN-00001,ERP-PROV-MX-001-A,Sándwich Comida Caliente,comida_caliente,inferred,19,272,742.4,0.3664,497
+34,CN-00026,ERP-PROV-MX-026-A,Premium Cafe Molido,cafe_molido,inferred,19,271,743.8,0.3643,500
+35,CN-00018,ERP-PROV-MX-018-A,Tradicional Cafe Molido,cafe_molido,explicit,18,261,719.3,0.3628,502
+36,CN-00006,ERP-PROV-MX-006-C,Estándar Cafe Grano,cafe_grano,inferred,20,295,813.3,0.3627,502
+37,CN-00046,ERP-PROV-MX-046-A,Termo Mercancia,mercancia,inferred,19,268,743.8,0.3603,505
+38,CN-00019,ERP-PROV-MX-019-D,Gourmet Cafe Molido,cafe_molido,explicit,16,230,644.6,0.3568,510
+39,CN-00007,ERP-PROV-MX-007-D,Selección Cafe Grano,cafe_grano,explicit,17,245,689.4,0.3554,512
+40,CN-00060,ERP-PROV-MX-060-A,Espresso Cafe Grano,cafe_grano,explicit,19,268,757.5,0.3538,514
+41,CN-00040,ERP-PROV-MX-040-A,Chocolate Bebidas,bebidas,explicit,21,300,848.4,0.3536,515
+42,CN-00008,ERP-PROV-MX-008-C,Empanada Panaderia,panaderia,explicit,13,186,526.3,0.3534,515
+43,CN-00017,ERP-PROV-MX-017-B,Quiche Comida Caliente,comida_caliente,explicit,20,274,781.7,0.3505,519
+44,CN-00066,ERP-PROV-MX-066-B,Mocha Bebidas,bebidas,explicit,25,348,996.4,0.3493,521
+45,CN-00029,ERP-PROV-MX-029-C,Termo Mercancia,mercancia,explicit,20,278,796.7,0.3489,522
+46,CN-00032,ERP-PROV-MX-032-D,Americano Cafe Grano,cafe_grano,explicit,15,208,600.2,0.3466,525
+47,CN-00039,ERP-PROV-MX-039-B,Taza Mercancia,mercancia,explicit,21,287,828.4,0.3465,525
+48,CN-00009,ERP-PROV-MX-009-B,Termo Mercancia,mercancia,explicit,19,259,750.4,0.3452,527
+49,CN-00048,ERP-PROV-MX-048-C,Bolillo Panaderia,panaderia,explicit,16,223,647.9,0.3442,529
+50,CN-00028,ERP-PROV-MX-028-D,Selección Cafe Molido,cafe_molido,explicit,21,289,850.2,0.3399,535
+51,CN-00044,ERP-PROV-MX-044-A,Filtros Mercancia,mercancia,explicit,16,215,633.9,0.3392,537
+52,CN-00063,ERP-PROV-MX-063-C,Gourmet Cafe Molido,cafe_molido,explicit,22,297,878.8,0.3380,538
+53,CN-00031,ERP-PROV-MX-031-A,Termo Mercancia,mercancia,inferred,16,215,636.7,0.3377,539
+54,CN-00020,ERP-PROV-MX-020-C,Taza Mercancia,mercancia,explicit,18,235,697.7,0.3368,540
+55,CN-00030,ERP-PROV-MX-030-C,Molinillo Mercancia,mercancia,explicit,14,188,561.6,0.3347,544
+56,CN-00050,ERP-PROV-MX-050-A,Chai Bebidas,bebidas,explicit,16,210,629.3,0.3337,545
+57,CN-00024,ERP-PROV-MX-024-A,Americano Cafe Molido,cafe_molido,explicit,18,233,698.6,0.3335,546
+58,CN-00043,ERP-PROV-MX-043-A,Filtros Mercancia,mercancia,explicit,21,274,824.9,0.3321,548
+59,CN-00022,ERP-PROV-MX-022-A,Ensalada Comida Caliente,comida_caliente,explicit,15,201,606.1,0.3316,549
+60,CN-00033,ERP-PROV-MX-033-D,Especial Cafe Molido,cafe_molido,explicit,19,254,770.6,0.3296,552
+61,CN-00035,ERP-PROV-MX-035-A,Sándwich Comida Caliente,comida_caliente,explicit,18,242,736.3,0.3287,554
+62,CN-00055,ERP-PROV-MX-055-C,Termo Mercancia,mercancia,explicit,20,263,804.2,0.3270,557
+63,CN-00051,ERP-PROV-MX-051-C,Termo Mercancia,mercancia,explicit,16,201,618.7,0.3249,560
+64,CN-00062,ERP-PROV-MX-062-B,Wrap Comida Caliente,comida_caliente,explicit,14,180,554.3,0.3247,560
+65,CN-00070,ERP-PROV-MX-070-D,Molinillo Mercancia,mercancia,explicit,20,260,808.6,0.3215,566
+66,CN-00011,ERP-PROV-MX-011-C,Bolillo Panaderia,panaderia,inferred,21,271,843.7,0.3212,567
+67,CN-00065,ERP-PROV-MX-065-D,Estándar Cafe Molido,cafe_molido,explicit,18,226,714.1,0.3165,575
+68,CN-00021,ERP-PROV-MX-021-A,Concha Panaderia,panaderia,inferred,19,233,741.4,0.3143,579
+69,CN-00041,ERP-PROV-MX-041-D,Gourmet Cafe Molido,cafe_molido,inferred,13,163,523.7,0.3112,585
+70,CN-00010,ERP-PROV-MX-010-D,Descafeinado Cafe Grano,cafe_grano,explicit,18,218,707.2,0.3083,590

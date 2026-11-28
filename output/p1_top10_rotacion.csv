@@ -1,0 +1,11 @@
+posicion,sku_pos,sku_erp,producto,categoria,origen_mapeo_pos,tiendas_con_inventario,unidades_netas_vendidas,stock_promedio_unidades,rotacion_6m,dias_de_inventario
+1,CN-00049,ERP-PROV-MX-049-A,Mocha Bebidas,bebidas,explicit,19,347,742.5,0.4674,389
+2,CN-00068,ERP-PROV-MX-068-C,Croissant Panaderia,panaderia,explicit,18,315,710.3,0.4435,410
+3,CN-00015,ERP-PROV-MX-015-D,Especial Cafe Molido,cafe_molido,explicit,17,296,684.1,0.4327,421
+4,CN-00067,ERP-PROV-MX-067-C,Premium Cafe Molido,cafe_molido,explicit,18,311,720.8,0.4314,422
+5,CN-00036,ERP-PROV-MX-036-A,Gourmet Cafe Grano,cafe_grano,inferred,17,292,684.5,0.4266,427
+6,CN-00047,ERP-PROV-MX-047-B,Filtros Mercancia,mercancia,explicit,18,302,713.3,0.4234,430
+7,CN-00069,ERP-PROV-MX-069-C,Estándar Cafe Grano,cafe_grano,explicit,18,298,719.1,0.4144,439
+8,CN-00053,ERP-PROV-MX-053-A,Sándwich Comida Caliente,comida_caliente,explicit,17,272,665.0,0.4090,445
+9,CN-00012,ERP-PROV-MX-012-B,Sándwich Comida Caliente,comida_caliente,explicit,13,214,525.9,0.4069,447
+10,CN-00052,ERP-PROV-MX-052-C,Americano Cafe Molido,cafe_molido,explicit,19,302,744.0,0.4059,448

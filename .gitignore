@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Source data is not published (it includes customer personal data); see README
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated DuckDB model (rebuilt by the pipeline)
+warehouse/

@@ -1,0 +1,4 @@
+sku_pos,sku_erp,producto,origen_mapeo_pos,tiendas_con_margen_negativo,tiendas_que_lo_venden,negativo_en_ecommerce,precio_promedio_mxn,costo_promedio_mxn,venta_neta_mxn,margen_mxn,margen_pct
+CN-00015,ERP-PROV-MX-015-D,Especial Cafe Molido,explicit,40,40,False,362.62,474.76,684628.06,-211718.58,-30.9
+CN-00002,ERP-PROV-MX-002-B,Sándwich Comida Caliente,explicit,40,40,False,131.74,169.02,228704.06,-64722.88,-28.3
+CN-00001,ERP-PROV-MX-001-A,Sándwich Comida Caliente,inferred,40,40,False,74.6,84.17,127412.55,-16350.21,-12.8

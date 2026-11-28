@@ -1,0 +1,121 @@
+sku_pos,producto,tienda,ciudad,unidades_netas,venta_neta_mxn,costo_mxn,margen_mxn,margen_pct
+CN-00001,Sándwich Comida Caliente,T001,CDMX,69,5163.46,5796.00,-632.54,-12.3
+CN-00001,Sándwich Comida Caliente,T002,Guadalajara,37,2743.89,3108.00,-364.11,-13.3
+CN-00001,Sándwich Comida Caliente,T003,Monterrey,37,2732.40,3108.00,-375.60,-13.7
+CN-00001,Sándwich Comida Caliente,T004,Puebla,63,4671.67,5300.65,-628.98,-13.5
+CN-00001,Sándwich Comida Caliente,T005,Querétaro,40,2978.91,3394.60,-415.69,-14.0
+CN-00001,Sándwich Comida Caliente,T006,León,39,2899.05,3276.00,-376.95,-13.0
+CN-00001,Sándwich Comida Caliente,T007,Mérida,43,3184.41,3620.65,-436.24,-13.7
+CN-00001,Sándwich Comida Caliente,T008,Cancún,33,2480.98,2780.65,-299.67,-12.1
+CN-00001,Sándwich Comida Caliente,T009,Hermosillo,37,2760.49,3108.00,-347.51,-12.6
+CN-00001,Sándwich Comida Caliente,T010,Chihuahua,40,2974.48,3360.00,-385.52,-13.0
+CN-00001,Sándwich Comida Caliente,T011,Tijuana,20,1493.87,1680.00,-186.13,-12.5
+CN-00001,Sándwich Comida Caliente,T012,Mexicali,59,4406.43,4973.30,-566.87,-12.9
+CN-00001,Sándwich Comida Caliente,T013,Ciudad Juárez,43,3189.39,3629.30,-439.91,-13.8
+CN-00001,Sándwich Comida Caliente,T014,Nuevo Laredo,38,2837.17,3192.00,-354.83,-12.5
+CN-00001,Sándwich Comida Caliente,T015,Reynosa,52,3892.61,4368.00,-475.39,-12.2
+CN-00001,Sándwich Comida Caliente,T016,CDMX,47,3504.41,3956.65,-452.24,-12.9
+CN-00001,Sándwich Comida Caliente,T017,Guadalajara,59,4401.95,4964.65,-562.70,-12.8
+CN-00001,Sándwich Comida Caliente,T018,Monterrey,54,4035.88,4536.00,-500.12,-12.4
+CN-00001,Sándwich Comida Caliente,T019,Puebla,34,2532.22,2856.00,-323.78,-12.8
+CN-00001,Sándwich Comida Caliente,T020,Querétaro,49,3672.47,4116.00,-443.53,-12.1
+CN-00001,Sándwich Comida Caliente,T021,León,60,4456.31,5040.00,-583.69,-13.1
+CN-00001,Sándwich Comida Caliente,T022,Mérida,41,3074.64,3457.96,-383.32,-12.5
+CN-00001,Sándwich Comida Caliente,T023,Cancún,41,3032.06,3469.95,-437.89,-14.4
+CN-00001,Sándwich Comida Caliente,T024,Hermosillo,36,2681.54,3024.00,-342.46,-12.8
+CN-00001,Sándwich Comida Caliente,T025,Chihuahua,29,2148.36,2436.00,-287.64,-13.4
+CN-00001,Sándwich Comida Caliente,T026,Tijuana,49,3673.85,4159.25,-485.40,-13.2
+CN-00001,Sándwich Comida Caliente,T027,Mexicali,51,3784.01,4318.60,-534.59,-14.1
+CN-00001,Sándwich Comida Caliente,T028,Ciudad Juárez,40,3006.06,3360.00,-353.94,-11.8
+CN-00001,Sándwich Comida Caliente,T029,Nuevo Laredo,41,3074.90,3444.00,-369.10,-12.0
+CN-00001,Sándwich Comida Caliente,T030,Reynosa,30,2255.93,2518.23,-262.30,-11.6
+CN-00001,Sándwich Comida Caliente,T031,CDMX,69,5220.90,5804.65,-583.75,-11.2
+CN-00001,Sándwich Comida Caliente,T032,Guadalajara,30,2256.59,2520.00,-263.41,-11.7
+CN-00001,Sándwich Comida Caliente,T033,Monterrey,36,2684.41,3034.42,-350.01,-13.0
+CN-00001,Sándwich Comida Caliente,T034,Puebla,27,2030.33,2285.30,-254.97,-12.6
+CN-00001,Sándwich Comida Caliente,T035,Querétaro,29,2158.52,2436.00,-277.48,-12.9
+CN-00001,Sándwich Comida Caliente,T036,León,40,2966.39,3360.00,-393.61,-13.3
+CN-00001,Sándwich Comida Caliente,T037,Mérida,41,3079.51,3452.65,-373.14,-12.1
+CN-00001,Sándwich Comida Caliente,T038,Cancún,45,3336.51,3780.00,-443.49,-13.3
+CN-00001,Sándwich Comida Caliente,T039,Hermosillo,35,2593.40,2957.30,-363.90,-14.0
+CN-00001,Sándwich Comida Caliente,T040,Chihuahua,45,3342.19,3780.00,-437.81,-13.1
+CN-00002,Sándwich Comida Caliente,T001,CDMX,30,3980.34,5064.35,-1084.01,-27.2
+CN-00002,Sándwich Comida Caliente,T002,Guadalajara,41,5376.37,6959.52,-1583.15,-29.4
+CN-00002,Sándwich Comida Caliente,T003,Monterrey,27,3539.78,4573.49,-1033.71,-29.2
+CN-00002,Sándwich Comida Caliente,T004,Puebla,29,3864.65,4920.51,-1055.86,-27.3
+CN-00002,Sándwich Comida Caliente,T005,Querétaro,39,5136.71,6608.29,-1471.58,-28.6
+CN-00002,Sándwich Comida Caliente,T006,León,37,4828.89,6299.99,-1471.10,-30.5
+CN-00002,Sándwich Comida Caliente,T007,Mérida,55,7204.83,9214.65,-2009.82,-27.9
+CN-00002,Sándwich Comida Caliente,T008,Cancún,43,5656.79,7256.25,-1599.46,-28.3
+CN-00002,Sándwich Comida Caliente,T009,Hermosillo,44,5778.43,7427.31,-1648.88,-28.5
+CN-00002,Sándwich Comida Caliente,T010,Chihuahua,30,3946.29,5038.50,-1092.21,-27.7
+CN-00002,Sándwich Comida Caliente,T011,Tijuana,57,7551.65,9596.79,-2045.14,-27.1
+CN-00002,Sándwich Comida Caliente,T012,Mexicali,30,4001.84,5058.63,-1056.79,-26.4
+CN-00002,Sándwich Comida Caliente,T013,Ciudad Juárez,82,10791.28,13812.43,-3021.15,-28.0
+CN-00002,Sándwich Comida Caliente,T014,Nuevo Laredo,48,6367.40,8131.20,-1763.80,-27.7
+CN-00002,Sándwich Comida Caliente,T015,Reynosa,35,4655.25,5934.56,-1279.31,-27.5
+CN-00002,Sándwich Comida Caliente,T016,CDMX,54,7065.79,9105.64,-2039.85,-28.9
+CN-00002,Sándwich Comida Caliente,T017,Guadalajara,33,4346.87,5551.47,-1204.60,-27.7
+CN-00002,Sándwich Comida Caliente,T018,Monterrey,50,6614.98,8472.30,-1857.32,-28.1
+CN-00002,Sándwich Comida Caliente,T019,Puebla,23,3039.66,3906.93,-867.27,-28.5
+CN-00002,Sándwich Comida Caliente,T020,Querétaro,52,6852.78,8787.69,-1934.91,-28.2
+CN-00002,Sándwich Comida Caliente,T021,León,35,4568.78,5878.21,-1309.43,-28.7
+CN-00002,Sándwich Comida Caliente,T022,Mérida,37,4889.26,6278.90,-1389.64,-28.4
+CN-00002,Sándwich Comida Caliente,T023,Cancún,45,5940.84,7635.09,-1694.25,-28.5
+CN-00002,Sándwich Comida Caliente,T024,Hermosillo,34,4434.50,5746.70,-1312.20,-29.6
+CN-00002,Sándwich Comida Caliente,T025,Chihuahua,35,4564.96,5905.11,-1340.15,-29.4
+CN-00002,Sándwich Comida Caliente,T026,Tijuana,28,3672.48,4730.08,-1057.60,-28.8
+CN-00002,Sándwich Comida Caliente,T027,Mexicali,38,5002.33,6428.66,-1426.33,-28.5
+CN-00002,Sándwich Comida Caliente,T028,Ciudad Juárez,38,4948.81,6392.87,-1444.06,-29.2
+CN-00002,Sándwich Comida Caliente,T029,Nuevo Laredo,73,9580.23,12336.16,-2755.93,-28.8
+CN-00002,Sándwich Comida Caliente,T030,Reynosa,38,5051.97,6454.28,-1402.31,-27.8
+CN-00002,Sándwich Comida Caliente,T031,CDMX,62,8144.78,10484.15,-2339.37,-28.7
+CN-00002,Sándwich Comida Caliente,T032,Guadalajara,43,5656.72,7286.76,-1630.04,-28.8
+CN-00002,Sándwich Comida Caliente,T033,Monterrey,39,5214.76,6598.03,-1383.27,-26.5
+CN-00002,Sándwich Comida Caliente,T034,Puebla,61,8105.00,10266.44,-2161.44,-26.7
+CN-00002,Sándwich Comida Caliente,T035,Querétaro,40,5300.31,6755.93,-1455.62,-27.5
+CN-00002,Sándwich Comida Caliente,T036,León,70,9182.84,11884.38,-2701.54,-29.4
+CN-00002,Sándwich Comida Caliente,T037,Mérida,58,7549.39,9802.58,-2253.19,-29.8
+CN-00002,Sándwich Comida Caliente,T038,Cancún,35,4642.98,5936.74,-1293.76,-27.9
+CN-00002,Sándwich Comida Caliente,T039,Hermosillo,34,4514.28,5753.95,-1239.67,-27.5
+CN-00002,Sándwich Comida Caliente,T040,Chihuahua,54,7138.26,9151.42,-2013.16,-28.2
+CN-00015,Especial Cafe Molido,T001,CDMX,59,21592.72,28031.86,-6439.14,-29.8
+CN-00015,Especial Cafe Molido,T002,Guadalajara,39,14216.63,18504.40,-4287.77,-30.2
+CN-00015,Especial Cafe Molido,T003,Monterrey,37,13427.20,17551.12,-4123.92,-30.7
+CN-00015,Especial Cafe Molido,T004,Puebla,70,25374.32,32992.78,-7618.46,-30.0
+CN-00015,Especial Cafe Molido,T005,Querétaro,43,15593.69,20405.86,-4812.17,-30.9
+CN-00015,Especial Cafe Molido,T006,León,47,16907.04,22265.38,-5358.34,-31.7
+CN-00015,Especial Cafe Molido,T007,Mérida,45,16379.27,21372.50,-4993.23,-30.5
+CN-00015,Especial Cafe Molido,T008,Cancún,44,15937.76,20897.60,-4959.84,-31.1
+CN-00015,Especial Cafe Molido,T009,Hermosillo,30,10881.48,14239.94,-3358.46,-30.9
+CN-00015,Especial Cafe Molido,T010,Chihuahua,24,8691.65,11408.76,-2717.11,-31.3
+CN-00015,Especial Cafe Molido,T011,Tijuana,49,17492.81,23322.62,-5829.81,-33.3
+CN-00015,Especial Cafe Molido,T012,Mexicali,36,13077.33,17051.04,-3973.71,-30.4
+CN-00015,Especial Cafe Molido,T013,Ciudad Juárez,25,9083.53,11927.30,-2843.77,-31.3
+CN-00015,Especial Cafe Molido,T014,Nuevo Laredo,37,13481.58,17569.58,-4088.00,-30.3
+CN-00015,Especial Cafe Molido,T015,Reynosa,35,12590.54,16616.38,-4025.84,-32.0
+CN-00015,Especial Cafe Molido,T016,CDMX,59,21549.76,28088.86,-6539.10,-30.3
+CN-00015,Especial Cafe Molido,T017,Guadalajara,36,13051.69,17129.90,-4078.21,-31.2
+CN-00015,Especial Cafe Molido,T018,Monterrey,37,13386.77,17666.90,-4280.13,-32.0
+CN-00015,Especial Cafe Molido,T019,Puebla,59,21370.63,27897.62,-6526.99,-30.5
+CN-00015,Especial Cafe Molido,T020,Querétaro,28,10163.17,13325.28,-3162.11,-31.1
+CN-00015,Especial Cafe Molido,T021,León,27,9772.70,12811.76,-3039.06,-31.1
+CN-00015,Especial Cafe Molido,T022,Mérida,52,18931.03,24658.50,-5727.47,-30.3
+CN-00015,Especial Cafe Molido,T023,Cancún,72,26174.40,34006.38,-7831.98,-29.9
+CN-00015,Especial Cafe Molido,T024,Hermosillo,32,11631.05,15199.94,-3568.89,-30.7
+CN-00015,Especial Cafe Molido,T025,Chihuahua,33,11968.17,15765.44,-3797.27,-31.7
+CN-00015,Especial Cafe Molido,T026,Tijuana,56,20130.23,26497.86,-6367.63,-31.6
+CN-00015,Especial Cafe Molido,T027,Mexicali,52,18794.21,24737.36,-5943.15,-31.6
+CN-00015,Especial Cafe Molido,T028,Ciudad Juárez,34,12489.92,16250.46,-3760.54,-30.1
+CN-00015,Especial Cafe Molido,T029,Nuevo Laredo,58,21022.03,27587.08,-6565.05,-31.2
+CN-00015,Especial Cafe Molido,T030,Reynosa,62,22573.91,29382.80,-6808.89,-30.2
+CN-00015,Especial Cafe Molido,T031,CDMX,52,18578.86,24735.74,-6156.88,-33.1
+CN-00015,Especial Cafe Molido,T032,Guadalajara,58,21245.09,27375.60,-6130.51,-28.9
+CN-00015,Especial Cafe Molido,T033,Monterrey,58,21219.84,27417.62,-6197.78,-29.2
+CN-00015,Especial Cafe Molido,T034,Puebla,54,19531.76,25804.72,-6272.96,-32.1
+CN-00015,Especial Cafe Molido,T035,Querétaro,49,17532.20,23124.66,-5592.46,-31.9
+CN-00015,Especial Cafe Molido,T036,León,96,34721.77,45722.24,-11000.47,-31.7
+CN-00015,Especial Cafe Molido,T037,Mérida,47,17003.83,22361.00,-5357.17,-31.5
+CN-00015,Especial Cafe Molido,T038,Cancún,56,20332.46,26647.24,-6314.78,-31.1
+CN-00015,Especial Cafe Molido,T039,Hermosillo,44,15918.00,20917.68,-4999.68,-31.4
+CN-00015,Especial Cafe Molido,T040,Chihuahua,57,20807.03,27076.88,-6269.85,-30.1

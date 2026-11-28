@@ -1,0 +1,9 @@
+hallazgo,filas,tratamiento
+Devoluciones del POS (comprobante E),3079,Restan unidades y venta (venta neta = I - E)
+"Comprobantes del POS que no son venta (P pago, N nómina, T traslado)",893,Excluidos; quedan en core.audit_excluded_pos_lines con su motivo
+Productos cuyo SKU del POS no tiene mapeo explícito en el ERP,10,Vinculados por el número de producto compartido (origen = inferred)
+Productos de Shopify cuyo handle no tiene mapeo explícito en el ERP,6,Vinculados por el número de producto compartido (origen = inferred)
+Órdenes de Shopify en USD o EUR,3005,Convertidas a MXN con el tipo de cambio de la fecha de la orden
+Días con EUR exactamente en 22.0000 (posible tope en la fuente),63,Se usan tal cual; se reporta para validar con el cliente
+Snapshots de inventario con stock 'N/A',4417,Stock desconocido (NULL): no cuenta como quiebre ni entra al promedio
+Ventas físicas de los últimos 6 meses en pares tienda-SKU sin inventario en el ERP,15330,Fuera del cálculo de rotación (P1) para comparar ventas y stock de los mismos pares
